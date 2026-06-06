@@ -1,0 +1,19 @@
+[project]
+name = "claude-memory"
+version = "0.1.0"
+description = "Persistent cross-session memory system for Claude Code"
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+claude-memory = "claude_memory.cli:main"
+mem = "claude_memory.cli:main"
+
+[build-system]
+requires = ["setuptools>=45"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
